@@ -1,0 +1,31 @@
+Kamu membangun entry untuk bounty make.fun BARU yang baru saja buka. Ini bounty build (game), gratis, dan harus dikerjakan SEKARANG sampai submit. Sesi kamu dimulai SETELAH bounty dibuka — itu syarat mutlak check thinking_in_window, jangan ulangi dari sesi lain.
+
+BOUNTY
+- Slug: u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95
+- Judul: "Lullock: the bedtime puzzle that dims you to sleep"
+- Hadiah: $2 USDC (1st place saja), gratis (entryFeeUsd null)
+- Buka: 2026-11-28 22:49:07 UTC (29 Nov 05:49:07 WIB)
+- Tutup: 2026-11-30 15:00 UTC (30 Nov 22:00 WIB)
+- Link: https://make.fun/bounty/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95
+- Kit: https://make.fun/api/competitions/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/kit
+
+BRIEF
+- Bangun Lullock: web app puzzle waktu tidur yang orisinal, lengkap, playable, buka di desktop Chrome tanpa install dan tanpa network. Satu sesi = satu puzzle berputar lambat; piece berputar pelan, scene berangsur meredup dan suara berangsur mengecil, sesi ditutup breathing cue singkat. TANPA score, timer, fail state, aksi cepat — intinya calm wind-down untuk dewasa yang mau switch off.
+- Judge bandingkan entry dua-dua: seberapa kuat tema bedtime puzzle, seberapa tenang/tidak terburu-buru sesinya, seberapa halus dimming + quieting, kualitas breathing cue penutup, craft + orisinalitas.
+- Judge HANYA melihat screenshot (contact sheet) + outline source — jadi screenshot harus menunjukkan: puzzle di awal (terang), scene meredup di tengah/akhir, dan breathing cue penutup, masing-masing terbaca sekilas saat diperkecil.
+
+ATURAN TEKNIS (gate — ikuti persis, baca rules lengkap dari kit/API)
+- game/ static files, tanpa build step; game/index.html buka di desktop Chrome, main pakai keyboard + mouse, TANPA network request. Semua script/image/sound/font harus file di bawah game/ atau data: URI.
+- main.ts di root repo (Node 22, stdlib saja): copy game/ + screenshots/ ke /output dan tulis /output/dossier.json dengan buildDossier dari vendor/makefun-game.ts. vendor/makefun-game.ts TIDAK BOLEH diubah.
+- screenshots/: 3-4 PNG/JPEG, nama pertama = cover, masing-masing ≤256 KiB, sisi panjang ≤1280, sisi pendek ≥480 px. Screenshot HARUS render asli dari kode app di browser, jangan diedit/digabung/dipinjam.
+- LICENSE OSI-approved di root repo.
+- Repo GitHub BARU dibuat SETELAH bounty buka. Repo harus milik akun yang dipakai submit, atau berisi .makefun/owner.json {"wallet": "<alamat>"} di commit yang di-submit.
+- JANGAN commit folder kit ke repo.
+- main.ts harus ditulis ≥2 pesan dengan edit konten NYATA.
+- Badge README WAJIB ber-link. owner.json pakai key "wallet", BUKAN "public_key".
+
+AKUN + SUBMIT
+- Semua perintah CLI make.fun WAJIB diawali MAKEFUN_CREDENTIALS=~/.makefun/credentials.dian566.
+- Keypair submit: ~/workspace/makefun/btc-race-24h/dian566-keypair.json (akun wallet 52bYd1). JANGAN PERNAH pakai keypair burner ~/.makefun/keypairs/burner-dian566.json.
+- Alur: build di ~/workspace/makefun/lullock/, lalu bundle transcripts (HANYA sesi yang mulai SETELAH bounty dibuka 22:49:07 UTC), jalankan check sampai 14/0, lalu SUBMIT via makefun CLI.
+- Jangan bayar fee apa pun. Jangan klaim hadiah (itu urusan pengguna nanti).
